@@ -1,2 +1,2 @@
 # React_Team
-small app where you can view a list of team members, filter them by role, add a new member via a form, and toggle their active status, all styled with Tailwind or CSS Modules. we would be covering 
+small app where you can view a list of team members, filter them by role, add a new member via a form, and toggle their active status, all styled with Tailwind or CSS Modules. we would be covering major React Foundational Concepts like jsx syntax and concepts, functional components, prop and prop types, state with usestate, event handling, conditional rendering, lists and basic forms, controlled vs uncontrolled inputs component composition and children, Basic Styling Approaches, Inline, CSS modules, Tailwind utility classes react Devtools Orientation.
