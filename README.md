@@ -117,7 +117,7 @@ git --version
 
 ---
 
-## 🚀 Project Setup — Do This Before We Start
+## Project Setup — Do This Before We Start
 
 Once Node.js is installed, run the following commands in your terminal to create and open your project:
 
